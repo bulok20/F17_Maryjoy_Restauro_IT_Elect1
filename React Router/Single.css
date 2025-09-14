@@ -1,0 +1,26 @@
+Body{
+  background-color: black;
+  margin: 0;
+}
+nav{
+  gap: 30px;
+  display: flex;
+  background-color: darkgray;
+  padding: 8px;
+}
+nav a{
+  text-decoration: none;
+  background-color: black;
+  width: 60px;
+  padding: 8px;
+  color: white;
+  text-align: center;
+  border-radius: 50px;
+}
+nav a:hover{
+  background-color:white;
+  color: black;
+  transform: scale(1.10);
+  transition: 0.8s;
+  border: solid 1px #4D4D4D;
+}
